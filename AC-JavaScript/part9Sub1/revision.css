@@ -1,0 +1,14 @@
+
+.myCls {
+    font-size: 30px;
+    color:pink
+;}
+
+.myToggle{
+    background-color: red;
+}
+
+.removeCls {
+    display: none;
+    
+}

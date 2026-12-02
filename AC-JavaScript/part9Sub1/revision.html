@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>revison part 9</title>
+    <link rel="stylesheet" href="part9.css" />
+  </head>
+  <body>
+    <h1>Hello JavaScript!</h1>
+    <h2>Part 9 Of JavaScript : DOM</h2>
+
+    <hr />
+
+    <h1 id="title">Welcome</h1>
+    <p id="para">This is a paragraph</p>
+    <div id="box">I will be hideen!</div>
+    <img
+      id="myImg"
+      src="https://media.istockphoto.com/id/483724081/photo/yosemite-valley-landscape-and-river-california.jpg?s=612x612&w=0&k=20&c=QQ7rvq0Qbfpkug1Wbd36PGqkOntoPFKWxiE4w4tV-NE="
+      style="width: 200px; height: 150px"
+      alt="img"
+    />
+    <br />
+    <button id="btn">Click</button>
+
+    <hr />
+
+    <p class="text">This is paragraph one</p>
+    <p class="text">This is paragraph two</p>
+
+    <p class="info">First info</p>
+    <p class="info">Second info</p>
+
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <br />
+
+    <div class="item">Item A</div>
+    <div class="item">Item B</div>
+    <div class="item">Item C</div>
+    <br />
+    <button class="myBtn">Submit</button>
+
+    <hr />
+
+    <h1 id="mainTitle">Welcome to my page : query selectors</h1>
+    <p class="highlight">This is highlighed paragraph</p>
+    <ul>
+      <li class="item1">Item 1</li>
+      <li class="item1">Item 2</li>
+      <li class="item1">Item 3</li>
+    </ul>
+
+    <hr />
+
+    <h3>Manipulating attribute</h3>
+    <a id="myLink" href="https://google.com">Google</a> <br />
+    <img id="myImg" src="pic1.jpg" />
+    <p id="myPara" title="Hello title">Hover me</p>
+    <input id="myInput" type="text" />
+
+    <hr />
+
+    <h3>manipulating style = style property</h3>
+    <p id="text">This is a paragraph.</p>
+    <button onclick="changeColor()">Change Color</button>
+
+    <p id="para">Increase my font size!</p>
+    <button onclick="increaseFont()">Increase Font</button>
+
+    <div id="box" style="width: 100px; height: 100px">Box</div>
+    <button onclick="changeBackground()">Change Background</button>
+
+    <hr />
+    <h2 id="heading">manipulating style = using classList</h2>
+    <button onclick="addClass()">Add Class</button> <br />
+    <button onclick="toggleClass()">Toggle Class</button> <br />
+    <button onclick="removeClass()">Remove Class</button> <br />
+    <button onclick="checkClass()">Check Class</button> <br />
+    <button onclick="changeBackground()">Change Background</button>
+
+    <p id="para" class="hidden highlight">This is a sample paragraph.</p>
+
+    <script src="revision.js"></script>
+  </body>
+</html>
